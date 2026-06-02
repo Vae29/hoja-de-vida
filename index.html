@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valery Salinas Valencia – Desarrolladora de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+
+    <!-- Foto circular profesional -->
+    <div class="sidebar__avatar">
+      <div class="avatar-ring">
+        <img
+          src="assets/foto.jpeg"
+          alt="Foto de perfil de Valery Salinas Valencia"
+          class="avatar-img"
+        />
+      </div>
+    </div>
+
+    <!-- Nombre y título -->
+    <div class="sidebar__identity">
+      <h1 class="sidebar__name">Valery<br/>Salinas<br/>Valencia</h1>
+      <span class="sidebar__title">Desarrolladora de Software</span>
+    </div>
+
+    <!-- Separador decorativo -->
+    <div class="sidebar__divider"></div>
+
+    <!-- Datos de contacto -->
+    <nav class="sidebar__contact" aria-label="Contacto">
+      <a href="#" class="contact-item">
+        <span class="contact-icon">📍</span>
+        <span>Sevilla, Valle del Cauca<br/>Colombia</span>
+      </a>
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=valesalvalen@gmail.com" target="_blank" rel="noopener"
+        class="contact-item">
+        <span class="contact-icon">✉️</span>
+        <span>valesalvalen@gmail.com</span>
+      </a>
+      <a href="https://github.com/Vae29" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-icon">💻</span>
+        <span>GitHub</span>
+      </a>
+      <a href="https://wa.link/qyria8" target="_blank" rel="noopener" class="contact-item">
+        <span class="contact-icon">📞</span>
+        <span>+57 312 816 7533 (WhatsApp)</span>
+      </a>
+    </nav>
+
+    <!-- Navegación interna -->
+    <nav class="sidebar__nav" aria-label="Secciones">
+      <a href="#perfil" class="nav-link">Perfil</a>
+      <a href="#habilidades" class="nav-link">Habilidades</a>
+      <a href="#proyectos" class="nav-link">Proyectos</a>
+      <a href="#educacion" class="nav-link">Educación</a>
+      <a href="#soft-skills" class="nav-link">Soft Skills</a>
+      <a href="#aprendizaje" class="nav-link">Aprendizaje</a>
+    </nav>
+
+  </aside>
+
+  <!-- Main -->
+  <main class="main-content">
+
+    <!-- ── HERO ── -->
+    <section class="hero" aria-label="Presentación">
+      <div class="hero__badge">5° Semestre · Univalle</div>
+      <h2 class="hero__heading">
+        Construyendo software<br/>
+        <span class="hero__accent">con propósito</span>
+      </h2>
+      <!-- Línea animada decorativa -->
+      <div class="hero__line" aria-hidden="true"></div>
+      <p class="hero__sub">
+        Estudiante de Desarrollo de Software apasionada por el frontend,
+        backend y bases de datos. Adaptable, organizada y lista para crecer.
+      </p>
+      <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+    </section>
+
+    <!-- ── PERFIL PROFESIONAL ── -->
+    <section class="section fade-in" id="perfil" aria-labelledby="perfil-title">
+      <div class="section__label">01</div>
+      <h3 class="section__title" id="perfil-title">Perfil Profesional</h3>
+      <p class="section__text">
+        Soy estudiante de Desarrollo de Software en 5° semestre en la
+        Universidad del Valle, con interés en el desarrollo frontend, backend y
+        bases de datos. Me caracterizo por ser una persona adaptable, organizada
+        y resiliente ante los desafíos técnicos. En proyectos académicos he
+        asumido la coordinación y asignación de tareas, asegurando el
+        cumplimiento de objetivos y el trabajo colaborativo efectivo. Busco
+        oportunidades que me permitan crecer profesionalmente, idealmente en
+        entornos colaborativos y con posibilidad de trabajo remoto.
+      </p>
+    </section>
+
+    <!-- ── HABILIDADES TÉCNICAS ── -->
+    <section class="section fade-in" id="habilidades" aria-labelledby="hab-title">
+      <div class="section__label">02</div>
+      <h3 class="section__title" id="hab-title">Habilidades Técnicas</h3>
+
+      <!-- Grid de categorías -->
+      <div class="skills-grid">
+
+        <!-- Lenguajes -->
+        <div class="skill-category">
+          <h4 class="skill-category__name">Lenguajes</h4>
+          <div class="skill-bar-list">
+            <div class="skill-item">
+              <span class="skill-name">Python</span>
+              <div class="skill-track"><div class="skill-fill" data-width="89"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">HTML5</span>
+              <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">CSS3</span>
+              <div class="skill-track"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-track"><div class="skill-fill" data-width="30"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-category">
+          <h4 class="skill-category__name">Backend</h4>
+          <div class="skill-tags">
+            <span class="tag">Django</span>
+            <span class="tag">Apps web básicas</span>
+            <span class="tag">Integración BD</span>
+          </div>
+        </div>
+
+        <!-- Bases de Datos -->
+        <div class="skill-category">
+          <h4 class="skill-category__name">Bases de Datos</h4>
+          <div class="skill-tags">
+            <span class="tag">Diseño y creación</span>
+            <span class="tag">Modelado básico</span>
+            <span class="tag">Integración Django</span>
+          </div>
+        </div>
+
+        <!-- Control de Versiones -->
+        <div class="skill-category">
+          <h4 class="skill-category__name">Control de Versiones</h4>
+          <div class="skill-tags">
+            <span class="tag">Git</span>
+            <span class="tag">Trabajo colaborativo</span>
+            <span class="tag">Repositorios</span>
+          </div>
+        </div>
+
+      </div><!-- /skills-grid -->
+    </section>
+
+    <!-- ── PROYECTOS ── -->
+    <section class="section fade-in" id="proyectos" aria-labelledby="proj-title">
+      <div class="section__label">03</div>
+      <h3 class="section__title" id="proj-title">Proyectos</h3>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-card__index">01</div>
+          <h4 class="project-card__name">Juego en Python</h4>
+          <p class="project-card__desc">
+            Desarrollo de un juego utilizando librerías de Python, aplicando
+            lógica de programación y modularización.
+          </p>
+          <p class="project-card__link"><a href="https://github.com/anamez22/Juego.git" target="_blank" rel="noopener" class="cert-link">Ver más</a></p>
+          <div class="project-card__tags">
+            <span class="tag tag--dark">Python</span>
+            <span class="tag tag--dark">Lógica</span>
+            <span class="tag tag--dark">Modularización</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__index">02</div>
+          <h4 class="project-card__name">Aplicación tipo Paint</h4>
+          <p class="project-card__desc">
+            Aplicación básica de dibujo enfocada en manejo de eventos y
+            estructuras de datos.
+          </p>
+          <p class="project-card__link"><a href="https://drive.google.com/file/d/1-Xpa4Hi0OHDrT5qxY3TffZWIVS8Zhp54/view" target="_blank" rel="noopener" class="cert-link">Ver más</a></p>
+          <div class="project-card__tags">
+            <span class="tag tag--dark">Python</span>
+            <span class="tag tag--dark">Eventos</span>
+            <span class="tag tag--dark">Estructuras</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__index">03</div>
+          <h4 class="project-card__name">Reproductor de Música</h4>
+          <p class="project-card__desc">
+            Proyecto académico orientado a manipulación de archivos y estructuras
+            de datos en Python.
+          </p>
+          <p class="project-card__link"><a href="https://github.com/anamez22/Reproductor" target="_blank" rel="noopener" class="cert-link">Ver más</a></p>
+          <div class="project-card__tags">
+            <span class="tag tag--dark">Python</span>
+            <span class="tag tag--dark">Archivos</span>
+            <span class="tag tag--dark">Estructuras</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--featured">
+          <div class="project-card__index">04</div>
+          <span class="project-badge">En desarrollo</span>
+          <h4 class="project-card__name">Plataforma Web de Compra y Venta</h4>
+          <p class="project-card__desc">
+            Aplicación web full-stack desarrollada con Django integrando
+            frontend, backend y base de datos relacional.
+          </p>
+          <p class="project-card__link"><a href="https://drive.google.com/file/d/1oih_I4XrnZXeSpuuymKvKwuiMQrrC5yM/view?usp=sharing" class="cert-link">Ver más</a></p>
+          <div class="project-card__tags">
+            <span class="tag tag--light">Django</span>
+            <span class="tag tag--light">HTML/CSS</span>
+            <span class="tag tag--light">JavaScript</span>
+            <span class="tag tag--light">BD</span>
+          </div>
+        </article>
+
+      </div><!-- /projects-grid -->
+    </section>
+
+    <!-- ── EDUCACIÓN ── -->
+    <section class="section fade-in" id="educacion" aria-labelledby="edu-title">
+      <div class="section__label">04</div>
+      <h3 class="section__title" id="edu-title">Educación</h3>
+
+      <div class="timeline">
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">2018 – 2023, 6 años</span>
+            <h4 class="timeline__degree">Bachillerato</h4>
+            <p class="timeline__institution">Educación Media Completa</p>
+            <p class="timeline__detail">
+              Formación académica general en educación media, desarrollando
+              competencias en ciencias, humanidades y tecnología.
+              <a href="https://drive.google.com/file/d/1Pb-B5ffyacKmAznsMGO7Ewp9zHi_0Ptn/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Ver certificado</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">2022 – 2023, 2 años</span>
+            <h4 class="timeline__degree">Técnico en Programación de Software</h4>
+            <p class="timeline__institution">SENA</p>
+            <p class="timeline__detail">
+              Formación técnica especializada en desarrollo de software.
+              <a href="https://drive.google.com/file/d/1PQhEZHuIVKtysEmsU9u5-4zsf6OY3Hm_/view?usp=sharing" target="_blank" rel="noopener" class="cert-link">Ver certificado</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <span class="timeline__period">2024 – Actualidad</span>
+            <h4 class="timeline__degree">Tecnólogía en Desarrollo de Software</h4>
+            <p class="timeline__institution">Universidad del Valle · 5° Semestre</p>
+            <p class="timeline__detail">
+              Formación integral en programación, bases de datos, ingeniería de
+              software y desarrollo web. Participación activa en proyectos
+              colaborativos asumiendo roles de coordinación.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SOFT SKILLS ── -->
+    <section class="section fade-in" id="soft-skills" aria-labelledby="soft-title">
+      <div class="section__label">05</div>
+      <h3 class="section__title" id="soft-title">Habilidades Blandas</h3>
+
+      <div class="soft-grid">
+        <div class="soft-item">
+          <span class="soft-icon">🔄</span>
+          <span class="soft-name">Adaptabilidad</span>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">📋</span>
+          <span class="soft-name">Organización</span>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">🤝</span>
+          <span class="soft-name">Trabajo en equipo</span>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">🎯</span>
+          <span class="soft-name">Liderazgo situacional</span>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">💪</span>
+          <span class="soft-name">Resiliencia</span>
+        </div>
+        <div class="soft-item">
+          <span class="soft-icon">✅</span>
+          <span class="soft-name">Responsabilidad</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EN APRENDIZAJE ── -->
+    <section class="section fade-in" id="aprendizaje" aria-labelledby="learn-title">
+      <div class="section__label">06</div>
+      <h3 class="section__title" id="learn-title">En aprendizaje actualmente</h3>
+
+      <div class="learning-list">
+        <div class="learning-item">
+          <div class="learning-progress"></div>
+          <span>Profundización en JavaScript</span>
+        </div>
+        <div class="learning-item">
+          <div class="learning-progress"></div>
+          <span>Mejores prácticas en backend</span>
+        </div>
+        <div class="learning-item">
+          <div class="learning-progress"></div>
+          <span>Arquitectura básica de software</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+      <p>Diseñado y construido por · Valery Salinas Valencia © 2026</p>
+      <p class="footer__sub">Sevilla, Valle del Cauca – Colombia</p>
+    </footer>
+
+  </main><!-- /main-content -->
+
+  <!-- Botón menú solo en móvil -->
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
